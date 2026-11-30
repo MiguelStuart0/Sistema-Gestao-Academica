@@ -2,53 +2,59 @@
 
 ## 1. Descrição do Projeto
 
-O Sistema de Gestão Académica Simplificado é uma aplicação desenvolvida no âmbito da unidade curricular de programação.
+O Sistema de Gestão Académica Simplificado é uma aplicação desenvolvida no âmbito de um projeto académico, com o objetivo de facilitar a gestão de estudantes, unidades curriculares e classificações.
 
-O projeto pretende facilitar a gestão de informação académica, permitindo organizar dados de estudantes, unidades curriculares, avaliações e classificações.
+A aplicação permite organizar e consultar informações académicas de forma simples, através de uma interface gráfica.
 
-## 2. Problema
+## 2. Objetivos
 
-A gestão de estudantes, classificações e informação académica exige organização e controlo dos dados. A ausência de um sistema centralizado pode dificultar a consulta e atualização dessas informações.
-
-## 3. Objetivos
-
-- Desenvolver uma aplicação de gestão académica.
-- Organizar os dados dos estudantes.
-- Gerir unidades curriculares.
-- Registar avaliações e classificações.
+- Gerir registos de estudantes.
+- Registar e consultar unidades curriculares.
+- Registar classificações dos estudantes.
 - Calcular médias académicas.
-- Apresentar estatísticas sobre o desempenho dos estudantes.
+- Facilitar a consulta de informações académicas.
 
-## 4. Funcionalidades Previstas
+## 3. Funcionalidades Implementadas
 
-- Registo, consulta, edição e eliminação de estudantes.
-- Gestão de unidades curriculares.
-- Associação de estudantes às unidades curriculares.
-- Registo de avaliações e classificações.
-- Consulta de notas e cálculo de médias.
-- Apresentação de estatísticas académicas.
+- Registo de estudantes.
+- Consulta de estudantes registados.
+- Registo de unidades curriculares.
+- Consulta de unidades curriculares.
+- Registo de classificações.
+- Consulta do histórico de classificações.
+- Cálculo de médias académicas.
+- Pesquisa de classificações por estudante.
+- Filtragem de classificações por unidade curricular.
+- Interface gráfica interativa.
 
-## 5. Tecnologias Utilizadas
+## 4. Tecnologias Utilizadas
 
-- **Python:** linguagem de programação utilizada no desenvolvimento.
-- **SQLite:** sistema de gestão de base de dados.
-- **Tkinter:** biblioteca utilizada para desenvolver a interface gráfica.
+- Python
+- SQLite
+- CustomTkinter
+- GitHub
 
-## 6. Organização do Projeto
+## 5. Estrutura do Projeto
 
-O projeto será organizado em diferentes módulos, de forma a separar a interface gráfica, a lógica da aplicação e a gestão da base de dados.
+- `app.py` — Interface gráfica da aplicação.
+- `database.py` — Configuração e ligação à base de dados.
+- `logic.py` — Lógica e funcionalidades do sistema.
+- `testar_logic.py` — Testes das funcionalidades.
+- `academico.db` — Base de dados local criada durante a execução.
+
+## 6. Equipa e Desenvolvimento
+
+Projeto desenvolvido no âmbito da unidade curricular de Gestão de Projetos e Software, através de organização de tarefas, acompanhamento do desenvolvimento e utilização do GitHub.
+
+## 7. Estado do Projeto
+
+**Versão 0.2 — Protótipo Funcional**
+
+O sistema encontra-se em desenvolvimento, tendo já implementadas funcionalidades de gestão de estudantes, unidades curriculares, classificações e cálculo de médias académicas.
 
 ## 7. Equipa
 
 - Miguel Stuart
 - Daniel Trindade
 - Andre Filipe
-- Lucas
 
-## 8. Estado do Projeto
-
-O projeto encontra-se na fase de planeamento e desenvolvimento inicial.
-
-## 9. Repositório
-
-O código-fonte e a documentação do projeto encontram-se neste repositório GitHub.
